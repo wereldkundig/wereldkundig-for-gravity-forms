@@ -1,0 +1,27 @@
+# Validates a commit by running `composer test` (composer validate, PHPCS, unit tests, PHPStan).
+# Tag pushes are covered by release.yml, which runs the same test step before it builds the package.
+name: Test
+
+on:
+  push:
+    branches:
+      - '**'
+  pull_request:
+
+jobs:
+  test:
+    name: composer test
+    runs-on: ubuntu-slim
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          tools: composer:v2
+          coverage: none
+
+      - name: Tests
+        run: |
+          composer install --no-progress --prefer-dist
+          composer test
