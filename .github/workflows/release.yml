@@ -216,7 +216,7 @@ jobs:
         uses: 10up/action-wordpress-plugin-deploy@stable
         with:
           # Skip the SVN commit until WordPress.org is ready; remove dry-run to go live.
-          dry-run: true
+          dry-run: false
         env:
           SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
           SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
