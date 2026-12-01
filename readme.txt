@@ -58,7 +58,7 @@ This plugin connects to the Wereldkundig platform you configure under **Forms > 
 * **Fetching the themes and subscriber fields** (`GET /v1/subscribe/fields`): when you save the settings, and once an hour in the background while the platform is configured. No personal data is sent.
 * **Subscribing** (`POST /v2/subscribe`): when a visitor submits a form with the Wereldkundig subscribe box checked. It sends the email address, the names and other fields mapped in the feed, the chosen themes and categories, and whether existing subscribers may be updated. Nothing is sent when the box is not checked.
 
-The service is provided by Wereldkundig: [wereldkundig.nl](https://wereldkundig.nl/), API documentation at [docs.wereldkundig.nl/api](https://docs.wereldkundig.nl/api).
+The service is provided by Wereldkundig: [wereldkundig.nl](https://wereldkundig.nl/), Gravity Forms Add on documentation at [gravityforms.wereldkundig.nl](https://gravityforms.wereldkundig.nl/) and API documentation at [docs.wereldkundig.nl/api](https://docs.wereldkundig.nl/api).
 
 == Changelog ==
 
