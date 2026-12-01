@@ -132,7 +132,7 @@ jobs:
         working-directory: build
         run: zip -r "$SLUG-${{ steps.version.outputs.version }}.zip" "$SLUG"
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v6
         with:
           name: ${{ env.SLUG }}-${{ steps.version.outputs.version }}
           path: build/${{ env.SLUG }}
@@ -203,7 +203,7 @@ jobs:
       - uses: actions/checkout@v5
 
       # The package the build job checked and zipped, so WordPress.org gets exactly the same files as the GitHub Release.
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v6
         with:
           name: ${{ env.SLUG }}-${{ needs.build.outputs.version }}
           path: build/${{ env.SLUG }}
