@@ -4,7 +4,7 @@ Tags: gravity forms, newsletter, subscribe, signup form, wereldkundig
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 8.2
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,9 @@ This plugin connects to the Wereldkundig platform you configure under **Forms > 
 The service is provided by Wereldkundig: [wereldkundig.nl](https://wereldkundig.nl/), API documentation at [docs.wereldkundig.nl/api](https://docs.wereldkundig.nl/api).
 
 == Changelog ==
+
+= 1.1.1 =
+* Remove Dutch translation files from repo so they can be translated via translate.wordpress.org
 
 = 1.1.0 =
 * Feed setting to update an existing subscriber on the Wereldkundig newsletter platform (off by default).
