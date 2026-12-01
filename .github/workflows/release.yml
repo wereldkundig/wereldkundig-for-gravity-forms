@@ -189,7 +189,9 @@ jobs:
     name: Deploy to WordPress.org
     runs-on: ubuntu-latest
     needs: build
-    if: github.event_name == 'push' && needs.build.outputs.prerelease == 'false'
+    # build runs composer test before it publishes the GitHub Release. success()
+    # skips this SVN push when that job fails. A tag that is a pre-release stays on GitHub.
+    if: ${{ success() && github.event_name == 'push' && needs.build.outputs.prerelease == 'false' }}
 
     # plugin-assets.yml commits to the same SVN repository; never run both at once.
     concurrency:
